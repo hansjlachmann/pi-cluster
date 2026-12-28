@@ -92,6 +92,11 @@ spec:
                   name: openerp-secret
                   key: jwt-secret
                   optional: true
+            # Visitors of goeasyerp.org/demo create their own demo user (24 hours)
+            - name: DEMO_SIGNUP
+              value: "true"
+            - name: DEMO_SIGNUP_ORIGINS
+              value: "https://goeasyerp.org"
           securityContext:
             allowPrivilegeEscalation: false
           volumeMounts:
